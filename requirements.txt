@@ -1,0 +1,24 @@
+# Core deep learning framework
+tensorflow>=2.12.0
+
+# Image processing
+opencv-python>=4.7.0
+Pillow>=9.4.0
+
+# Numerical computing and data handling
+numpy>=1.23.0
+
+# Visualisation
+matplotlib>=3.7.0
+
+# Model evaluation and class weight computation
+scikit-learn>=1.2.0
+
+# Smooth training curve visualisation
+scipy
+
+# Web application interface
+streamlit>=1.28.0
+
+# Dataset download from Kaggle
+kaggle>=1.5.0
